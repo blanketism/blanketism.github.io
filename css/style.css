@@ -203,8 +203,7 @@ main {
   border: 1px solid var(--card-border);
   border-radius: 18px;
   box-shadow: 0 0 0 var(--card-ring) var(--surface);
-  display: flex;
-  flex-direction: column;
+  display: grid;        /* one column by default; variants add columns */
   gap: 8px;
   color: var(--heading);
   transition: border-color 0.15s ease;
@@ -278,7 +277,6 @@ main {
 
 .card--doc {
   min-height: 132px;
-  display: grid;
   grid-template-columns: auto 1fr;
   gap: 6px 16px;
   align-content: center;
