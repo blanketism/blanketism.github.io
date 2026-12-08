@@ -136,7 +136,8 @@ main {
   align-items: center;
 }
 
-.tabs a {
+/* :where() keeps this below a:hover in specificity, so tabs get the global hover */
+.tabs :where(a) {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -144,8 +145,6 @@ main {
   letter-spacing: 0.03em;
   color: var(--heading);
 }
-
-.tabs a:hover { color: var(--link-hover); }
 
 .tabs a[aria-current="page"] { font-weight: bold; }
 
