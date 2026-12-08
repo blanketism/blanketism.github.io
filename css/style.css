@@ -30,8 +30,19 @@
   --card-hover: #ad89e2;
   --card-ring: 5px;   /* white halo around cards; grids pad by this much so it isn't clipped */
 
-  /* Type and layout */
+  /* Type */
   --font: "Pagella", "Palatino Linotype", Palatino, "Book Antiqua", serif;
+  --fs-display: clamp(44px, 5vw, 64px);
+  --fs-xl: 28px;
+  --fs-lg: 20px;
+  --fs-md: 18px;
+  --fs-base: 16px;
+  --fs-sm: 13px;
+  --lh-tight: 1.2;
+  --lh-snug: 1.3;
+  --lh-body: 1.5;
+
+  /* Layout */
   --column: 860px;
   --gutter: 24px;
 
@@ -51,6 +62,7 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
+  font-size: var(--fs-base);
   display: flex;
   flex-direction: column;
   min-height: 100vh;
@@ -62,14 +74,14 @@ a:hover { color: var(--link-hover); }
 h1, h2, h3 { margin: 0; color: var(--heading); }
 
 h1 {
-  font-size: clamp(44px, 5vw, 64px);
+  font-size: var(--fs-display);
   line-height: 1.05;
   letter-spacing: -0.015em;
 }
 
-h2 { font-size: 28px; line-height: 1.2; }
+h2 { font-size: var(--fs-xl); line-height: var(--lh-tight); }
 
-p { margin: 0; line-height: 1.5; }
+p { margin: 0; line-height: var(--lh-body); }
 p + p { margin-top: 1em; }
 
 /*
@@ -99,7 +111,7 @@ p + p { margin-top: 1em; }
   display: flex;
   align-items: center;
   min-height: 44px;
-  font-size: 20px;
+  font-size: var(--fs-lg);
   font-weight: bold;
   color: var(--heading);
 }
@@ -122,7 +134,7 @@ main {
   margin: 0 auto;
   padding: 24px 0 56px;
   border-top: 1px solid var(--rule);
-  font-size: 13px;
+  font-size: var(--fs-sm);
   color: var(--muted);
 }
 
@@ -141,7 +153,7 @@ main {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 18px;
+  font-size: var(--fs-md);
   letter-spacing: 0.03em;
   color: var(--heading);
 }
@@ -165,8 +177,8 @@ main {
 
 .lead {
   max-width: 640px;
-  font-size: 20px;
-  line-height: 1.3;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-snug);
 }
 
 .section {
@@ -225,8 +237,8 @@ main {
 /* Card parts */
 
 .card__title {
-  font-size: 20px;
-  line-height: 1.2;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-tight);
   font-weight: bold;
   color: var(--card-title);
 }
@@ -241,8 +253,8 @@ main {
 .card__link:hover { color: var(--card-title); }   /* keep the title color, not the site link hover */
 
 .card__meta {
-  font-size: 16px;
-  line-height: 1.5;
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
   color: var(--muted);
 }
 
