@@ -1,0 +1,38 @@
+/* Palette picker in the PDF.js toolbar (see palette.js). Built from the
+   viewer's own toolbar and menu classes; this only adds the swatches. */
+
+/* Positioned like the viewer's own #secondaryToolbar menu. */
+#paletteMenu {
+  position: absolute;
+  z-index: 30000;
+  width: max-content;
+  cursor: default;
+}
+
+#paletteMenu.hidden { display: none; }
+
+/* toolbarButton draws a masked icon in ::before; this button shows a swatch instead. */
+#paletteButton::before,
+.paletteOption::before { content: none; }
+
+/* A chip of the paper color with dots for the main, special and personal colors. */
+.paletteSwatch {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 2px;
+  width: auto !important;
+  height: auto !important;
+  padding: 3px 4px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px var(--doorhanger-separator-color, rgb(0 0 0 / 0.2));
+  overflow: visible !important;
+}
+
+.paletteSwatch > span {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+#paletteMenu .menuContainer { min-width: 160px; }
