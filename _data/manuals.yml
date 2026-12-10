@@ -1,11 +1,13 @@
 - author: Dummit & Foote's
   title: Abstract Algebra
+  href: /viewer/?book=dummit
   edition: third edition
   pdf: https://blanketism.github.io/Dummit-Foote-Solutions/dummit-foote-aa-exercises.pdf
   repo: https://github.com/blanketism/Dummit-Foote-Solutions
 
 - author: Axler's
   title: Linear Algebra Done Right
+  href: /viewer/?book=axler
   edition: fourth edition
   pdf: https://blanketism.github.io/Axler-Solutions/axler-ladr-exercises.pdf
   repo: https://github.com/blanketism/Axler-Solutions
