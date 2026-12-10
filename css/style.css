@@ -85,7 +85,6 @@ h1 {
 h2 { font-size: var(--fs-xl); line-height: var(--lh-tight); }
 
 p { margin: 0; line-height: var(--lh-body); }
-p + p { margin-top: 1em; }
 
 /*
   Layout: header, page column, footer all share the same column and gutter
@@ -194,6 +193,13 @@ main {
   padding-bottom: 8px;
   border-bottom: 1px solid var(--rule);
 }
+
+/* A section's body: ordinary flow, so text blocks sit closer than the
+   section's flex gap. Card grids keep the wider gap. */
+.prose > * { margin: 0; }
+.prose > * + * { margin-top: 0.75em; }
+.prose > * + .card-grid { margin-top: 28px; }
+.prose li { line-height: var(--lh-body); }
 
 /*
   Cards
