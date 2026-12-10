@@ -1,0 +1,17 @@
+- author: Dummit & Foote's
+  title: Abstract Algebra
+  edition: third edition
+  pdf: https://blanketism.github.io/Dummit-Foote-Solutions/dummit-foote-aa-exercises.pdf
+  repo: https://github.com/blanketism/Dummit-Foote-Solutions
+
+- author: Axler's
+  title: Linear Algebra Done Right
+  edition: fourth edition
+  pdf: https://blanketism.github.io/Axler-Solutions/axler-ladr-exercises.pdf
+  repo: https://github.com/blanketism/Axler-Solutions
+
+- author: Folland's
+  title: "Real Analysis: Modern Techniques and Their Applications"
+  edition: second edition
+  pdf: https://blanketism.github.io/Folland-Solutions/folland-ramtta-exercises.pdf
+  repo: https://github.com/blanketism/Folland-Solutions
