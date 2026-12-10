@@ -1,0 +1,22 @@
+{%- comment -%}
+  A grid of cards. Use: include cards.html items=site.data.FILE icon="ICON"
+  icon picks the card--<icon> modifier; an item's own icon overrides it.
+  Each item has href, title and meta, and optionally repo (source on GitHub).
+  Book items may give author, title, edition and pdf instead: the title
+  becomes "author <i>title</i>" and the meta "edition · view solutions".
+{%- endcomment -%}
+<div class="card-grid">
+{%- for c in include.items %}
+  {%- if c.author %}
+    {%- capture title %}{{ c.author }} <i>{{ c.title }}</i>{% endcapture %}
+    {%- capture meta %}{{ c.edition }} &middot; view solutions{% endcapture %}
+  {%- else %}
+    {%- assign title = c.title %}
+    {%- assign meta = c.meta %}
+  {%- endif %}
+  <div class="card card--icon card--{{ c.icon | default: include.icon }}">
+    <a class="card__title card__link" href="{{ c.href | default: c.pdf }}">{{ title }}</a>
+    <span class="card__meta">{{ meta }}{% if c.repo %} &middot; <a class="card__repo" href="{{ c.repo }}" aria-label="Source on GitHub" title="Source on GitHub"></a>{% endif %}</span>
+  </div>
+{%- endfor %}
+</div>

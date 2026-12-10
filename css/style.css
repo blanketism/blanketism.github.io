@@ -284,25 +284,28 @@ main {
 
 .card__repo:hover { color: var(--card-hover); }
 
-/* Document card: file icon on the left, title and meta stacked on the right */
+/* Icon card: icon on the left, title and meta stacked on the right.
+   Each icon modifier below sets --card-icon. */
 
-.card--doc {
+.card--icon {
   min-height: 132px;
   grid-template-columns: auto 1fr;
   gap: 6px 16px;
   align-content: center;
 }
 
-.card--doc::before {
+.card--icon::before {
   content: "";
   width: 28px;
   height: 28px;
   grid-row: 1 / span 2;
   align-self: center;
   background: var(--muted);
-  -webkit-mask: var(--icon-doc) center / contain no-repeat;
-          mask: var(--icon-doc) center / contain no-repeat;
+  -webkit-mask: var(--card-icon) center / contain no-repeat;
+          mask: var(--card-icon) center / contain no-repeat;
 }
+
+.card--doc        { --card-icon: var(--icon-doc); }
 
 /*
   Math
