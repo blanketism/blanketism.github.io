@@ -1,17 +1,10 @@
 ---
-layout: default
 ---
-<section class="page-intro" markdown="1">
 # hello!
 
 it's a new site. more content coming soon.
-{: .lead}
-</section>
 
-<section class="section" markdown="1">
-<div class="section-head" markdown="1">
 ## solutions manuals
-</div>
 
 below are the solution manuals i have created for various textbooks. clicking the GitHub icon will take you to the source repository for each manual. feel free to read, explore, and use them as needed, and i hope you find them helpful!
 
@@ -23,4 +16,3 @@ below are the solution manuals i have created for various textbooks. clicking th
   </div>
 {%- endfor %}
 </div>
-</section>

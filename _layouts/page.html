@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- comment -%}
+  Wraps a plain Markdown page in the site's sections:
+  everything before the first ## heading becomes the page intro,
+  and each ## heading starts a section, with the heading in its head.
+{%- endcomment -%}
+{%- assign parts = content | split: '<h2' -%}
+{%- assign intro = parts[0] | strip -%}
+{%- if intro != "" %}
+<section class="page-intro">
+{{ intro }}
+</section>
+{%- endif %}
+{%- for part in parts offset: 1 %}
+{%- assign head = part | split: '</h2>' | first %}
+{%- assign body = part | remove_first: head | remove_first: '</h2>' | strip %}
+
+<section class="section">
+<div class="section-head">
+<h2{{ head }}</h2>
+</div>
+{{ body }}
+</section>
+{%- endfor %}

@@ -175,7 +175,7 @@ main {
   gap: 14px;
 }
 
-.lead {
+.page-intro > p {
   max-width: 640px;
   font-size: var(--fs-lg);
   line-height: var(--lh-snug);
