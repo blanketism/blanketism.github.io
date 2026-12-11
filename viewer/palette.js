@@ -11,8 +11,8 @@
   'use strict';
 
   var BOOKS = {
-    dummit: 'Dummit-Foote-Solutions/dummit-foote-aa-exercises',
-    axler: 'Axler-Solutions/axler-ladr-exercises'
+    dummit: 'Dummit-Foote-Solutions/dummit-foote-aa-solutions',
+    axler: 'Axler-Solutions/axler-ladr-solutions'
   };
   var DEFAULT_BOOK = 'dummit';
 
