@@ -12,7 +12,8 @@
 
   var BOOKS = {
     dummit: 'Dummit-Foote-Solutions/dummit-foote-aa-solutions',
-    axler: 'Axler-Solutions/axler-ladr-solutions'
+    axler: 'Axler-Solutions/axler-ladr-solutions',
+    folland: 'Folland-Solutions/folland-ramtta-solutions'
   };
   var DEFAULT_BOOK = 'dummit';
 
